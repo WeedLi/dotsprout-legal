@@ -1,0 +1,43 @@
+* { box-sizing:border-box }
+body { margin:auto; max-width:52rem; padding:0 clamp(1rem,4vw,2rem); background:#f4f7ff; color:#203359; font:1rem/1.75 system-ui,sans-serif; overflow-wrap:anywhere }
+a { color:#294ebc; text-underline-offset:.22em }
+header,footer,nav,.brand { display:flex; align-items:center; gap:1rem; flex-wrap:wrap }
+header,footer { justify-content:space-between; padding:1.5rem 0 }
+.brand { gap:.7rem; color:inherit; font-size:1.3rem; font-weight:800; text-decoration:none }
+.brand img { border-radius:24% }
+.lang { padding:.45rem 1rem; background:white; border-radius:2rem; font-weight:600; text-decoration:none }
+.hero { position:relative; overflow:hidden; background:linear-gradient(115deg,#2344b8,#4667eb); color:white; border-radius:1.6rem; padding:clamp(1.25rem,5vw,2.4rem) }
+.hero div { max-width:68% }
+.rabbit { position:absolute; bottom:-15%; width:29%; right:3%; max-height:112%; object-fit:contain; object-position:bottom }
+h1,h2,h3 { line-height:1.35; letter-spacing:-.02em }
+h1 { font-size:clamp(1.85rem,5vw,2.5rem); margin:0 0 .6rem }
+h2 { margin:2rem 0 .9rem; font-size:1.35rem }
+h3 { font-size:1.08rem; margin:1.4rem 0 .5rem }
+p { margin:.45rem 0 .9rem }
+.mail,.download { display:inline-block; font-weight:700; padding:.65rem 1rem; border-radius:1rem; text-decoration:none }
+.mail { color:#203359; background:#ffda67; margin-top:.4rem }
+.download { color:#2344ae; background:#e8efff }
+.questions,#data,.legal { background:white; border-radius:1.35rem; padding:0 clamp(1rem,4vw,1.6rem) }
+details+details,aside,footer { border-top:1px solid #dbe4f4 }
+summary { cursor:pointer; font-weight:650; display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1rem 0; list-style:none }
+summary::-webkit-details-marker { display:none }
+summary:after { content:"+"; color:#385aca; font:1.45rem system-ui }
+details[open] summary:after { content:"−" }
+details p { margin:-.2rem 0 1rem; color:#405675 }
+#data,.legal { padding-block:1.6rem }
+#data,footer,aside { margin-top:1.6rem }
+#data h2 { margin-top:0 }
+.legal h1 { margin-top:1rem }
+.legal ul { padding-left:1.45rem }
+.dates { color:#526784; font-size:.93rem; margin:1rem 0 1.6rem }
+.dates p { margin:0 }
+footer { color:#526784; font-size:.94rem; padding-bottom:2rem }
+a:hover,summary:hover { text-decoration:underline }
+:focus-visible { outline:3px solid #e78d00; outline-offset:3px }
+@media(max-width:35rem) {
+  .hero div { max-width:none }
+  .hero h1 { padding-right:5rem; min-height:3rem }
+  .rabbit { width:4.5rem; bottom:auto; top:.4rem; right:.8rem; clip-path:inset(0 0 40% 0 round 0 0 45% 45%) }
+  .mail { font-size:.93rem }
+  header { padding:1rem 0 }
+}
